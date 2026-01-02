@@ -56,16 +56,19 @@ Tenho prazer em criar APIs, sistemas de autenticação e projetos com **boas pr�
 #### 🚚 [**API Logi Track**](https://github.com/Bilius10/api-Logi-Track)
 > Sistema de rastreamento logístico com **Spring Boot** e **RabbitMQ**, integrando filas e mensageria para comunicação assíncrona entre serviços.
 
+### 📝 [**Simple Notes**](https://github.com/Bilius10/Simple-notes)
+> Sistema para facilitar a organização de informações pessoais e colaborativas.
 ---
 
 ### 📊 Estatísticas do GitHub
 
 <div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Bilius10&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Bilius10 GitHub Stats" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bilius10&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Langs" />
+</div>
 
-![Stats](https://github-readme-stats.vercel.app/api?username=Bilius10&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Bilius10&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117)
-![Streak](https://streak-stats.demolab.com/?user=Bilius10&theme=tokyonight&hide_border=true&background=0d1117)
-
+<div align="center">
+  <img height="180em" src="https://streak-stats.demolab.com/?user=Bilius10&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
 </div>
 
 ---
@@ -76,6 +79,7 @@ Tenho prazer em criar APIs, sistemas de autenticação e projetos com **boas pr�
 
 [![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bilius10)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/)
+[![Portifolio](https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://bilius10.github.io/Portifolio/)
 
 
 </div>
