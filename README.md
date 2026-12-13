@@ -58,6 +58,9 @@ Tenho prazer em criar APIs, sistemas de autenticação e projetos com **boas pr�
 
 ### 📝 [**Simple Notes**](https://github.com/Bilius10/Simple-notes)
 > Sistema para facilitar a organização de informações pessoais e colaborativas.
+
+### 🛡️ [**Simple Guard**](https://github.com/Bilius10/simple-guard)
+> Plataforma self-hosted de monitoramento e segurança de dispositivos, com agentes móveis e desktop, rastreamento de localização e execução de comandos remotos.
 ---
 
 ### 📊 Estatísticas do GitHub
